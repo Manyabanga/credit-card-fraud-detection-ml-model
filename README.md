@@ -1,4 +1,4 @@
-# Credit Card Fraud Analysis
+# Credit Card Fraud Detection
 
 [![Docker Automated buil](https://img.shields.io/docker/automated/ellisvalentiner/credit-card-fraud.svg)]() [![Docker Build Statu](https://img.shields.io/docker/build/ellisvalentiner/credit-card-fraud.svg)]() [![GitHub release](https://img.shields.io/github/release/ellisvalentiner/credit-card-fraud.svg)]()
 
